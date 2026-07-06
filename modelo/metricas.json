@@ -1,0 +1,5 @@
+{
+  "pr_auc_cv": 0.668,
+  "pr_auc_teste": 0.654,
+  "threshold": 0.286
+}
