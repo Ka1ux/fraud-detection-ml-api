@@ -1,6 +1,6 @@
 # 🔐 Detecção de Fraude — Projeto ML Ponta-a-Ponta
 
-![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
+![CI](https://github.com/Ka1ux/fraud-detection-ml-api/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
 
 Projeto **pleno** de Ciência de Dados: um sistema completo de detecção de fraude
 em transações de cartão, do dado bruto ao **modelo servido via API**, com
