@@ -1,5 +1,7 @@
 # 🔐 Detecção de Fraude — Projeto ML Ponta-a-Ponta
 
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
+
 Projeto **pleno** de Ciência de Dados: um sistema completo de detecção de fraude
 em transações de cartão, do dado bruto ao **modelo servido via API**, com
 **testes automatizados**. Trata o desafio real de **classe desbalanceada**
@@ -75,3 +77,18 @@ curl -X POST localhost:8000/predict -H "Content-Type: application/json" \
 ## 💡 Próximos passos
 - Rastreamento de experimentos (MLflow) e monitoramento de *data drift*.
 - Containerização (Docker) e CI rodando os testes a cada push.
+
+## 🧠 Habilidades demonstradas
+
+- Modelagem de **classe desbalanceada** (métrica PR-AUC)
+- Validação cruzada e **ajuste de threshold**
+- Serviço de modelo via **API (FastAPI)**
+- **Testes automatizados** (pytest)
+- Persistência de modelo (joblib)
+
+---
+
+### 👤 Autor
+**Kauã Barroso** — Estudante de Engenharia de Computação, focado em Dados e IA.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kau%C3%A3barroso/)
